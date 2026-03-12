@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:element name="ImpressaoEtiqueta">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Status" type="xs:string" minOccurs="0"/>
+
+        <xs:element name="Produto">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CD_PRODUTO" type="xs:string"/>
+              <xs:element name="NM_PRODUTO" type="xs:string"/>
+              <xs:element name="CD_REDUZIDO" type="xs:string"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="QuantidadeImpressao" type="xs:int" minOccurs="0"/>
+        <xs:element name="Comando" type="xs:string" minOccurs="0"/>
+        <xs:element name="Timestamp" type="xs:string" minOccurs="0"/>
+
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+        <ImpressaoEtiqueta>
+          <Status>sucesso</Status>
+          <Modelo>modelo1</Modelo>
+          <Produto>
+            <CD_PRODUTO><![CDATA[01.00000002.019.0000159]]></CD_PRODUTO>
+            <NM_PRODUTO><![CDATA[PINO STRAHL 2P + T 16A 220V]]></NM_PRODUTO>
+            <CD_REDUZIDO><![CDATA[03618]]></CD_REDUZIDO>
+          </Produto>
+          <QuantidadeImpressao>3</QuantidadeImpressao>
+          <ArquivoEtiqueta>modelo01.btw</ArquivoEtiqueta>
+          <Timestamp>2026-03-12T19:30:07.792Z</Timestamp>
+        </ImpressaoEtiqueta>
